@@ -1,0 +1,27 @@
+{
+  "title": "SAMPLE ONLY, not the real CISA KEV catalog",
+  "catalogVersion": "sample",
+  "count": 4,
+  "vulnerabilities": [
+    {"cveID": "CVE-2021-44228", "vendorProject": "Apache", "product": "Log4j2",
+     "vulnerabilityName": "Apache Log4j2 Remote Code Execution Vulnerability",
+     "dateAdded": "2021-12-10", "shortDescription": "Log4j2 JNDI features allow remote code execution.",
+     "requiredAction": "Apply updates per vendor instructions.", "dueDate": "2021-12-24",
+     "knownRansomwareCampaignUse": "Known"},
+    {"cveID": "CVE-2017-0144", "vendorProject": "Microsoft", "product": "SMBv1",
+     "vulnerabilityName": "Microsoft SMBv1 Remote Code Execution Vulnerability",
+     "dateAdded": "2021-11-03", "shortDescription": "SMBv1 server allows remote code execution (EternalBlue).",
+     "requiredAction": "Apply updates per vendor instructions.", "dueDate": "2022-05-03",
+     "knownRansomwareCampaignUse": "Known"},
+    {"cveID": "CVE-2019-0708", "vendorProject": "Microsoft", "product": "Remote Desktop Services",
+     "vulnerabilityName": "Microsoft RDS Remote Code Execution Vulnerability (BlueKeep)",
+     "dateAdded": "2021-11-03", "shortDescription": "RDS allows remote code execution.",
+     "requiredAction": "Apply updates per vendor instructions.", "dueDate": "2022-05-03",
+     "knownRansomwareCampaignUse": "Unknown"},
+    {"cveID": "CVE-2023-4966", "vendorProject": "Citrix", "product": "NetScaler ADC and Gateway",
+     "vulnerabilityName": "Citrix NetScaler Information Disclosure Vulnerability (Citrix Bleed)",
+     "dateAdded": "2023-10-18", "shortDescription": "Sensitive information disclosure allows session hijacking.",
+     "requiredAction": "Apply updates per vendor instructions.", "dueDate": "2023-11-08",
+     "knownRansomwareCampaignUse": "Known"}
+  ]
+}
