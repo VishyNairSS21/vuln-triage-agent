@@ -76,17 +76,3 @@ tests/
 Six tests covering the parser, KEV ranking, tools, and the agent loop (using a fake
 OpenAI client so tests cost nothing).
 
-## Honest limits (good to say in interviews)
-
-- Only reads Nessus CSV so far. Other scanners would need their own parser.
-- The score weights are judgment calls, not a standard. You can tune them in scoring.py.
-- The agent loop is tested with a fake client. Test with a real key and read the output.
-- It does not know your business context (which servers are internet facing or hold
-  customer data). Adding an asset criticality file is a good next feature.
-
-## Ideas to extend it
-
-1. Add EPSS scores (exploit probability) as another ranking signal.
-2. Add an asset file with criticality per host and multiply the score by it.
-3. Add support for Qualys or OpenVAS exports.
-4. Save results to SQLite and track what got fixed between scans.
