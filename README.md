@@ -3,6 +3,8 @@
 Takes a Nessus CSV scan, figures out which problems actually matter, and uses an
 AI agent to explain what to fix first and answer your questions.
 
+<img src="report(VSTA).png" alt="Sample report" width="800">
+
 The big idea (your interview talking point): CVSS tells you how bad a bug COULD be.
 CISA KEV tells you whether attackers are ACTUALLY using it today. This tool puts
 KEV first, so a "medium" bug being exploited in the wild beats a "high" bug nobody uses.
@@ -20,8 +22,9 @@ KEV first, so a "medium" bug being exploited in the wild beats a "high" bug nobo
    Windows PowerShell:  $env:OPENAI_API_KEY="sk-..."
    Then:  python -m triage data/sample_scan.csv --ai --verbose
    Or chat with it:  python -m triage data/sample_scan.csv --chat --verbose
-5. Web app:  streamlit run app.py
-6. Run the tests:  python -m pytest -q tests
+5. Free option with Ollama: run ollama pull llama3.1:8b, then set OPENAI_API_KEY to ollama, OPENAI_BASE_URL to http://localhost:11434/v1, and OPENAI_MODEL to llama3.1:8b. Then run the same --ai command from step 4.
+6. Web app:  streamlit run app.py
+7. Run the tests:  python -m pytest -q tests
 
 ## What every file does
 
